@@ -1,12 +1,12 @@
-# 👩🏻‍💻 Suelen Marinho
+# 👩 Suelen Marinho
 
 ### Computer Science | Software Development
 
 ---
 
-🎓 Ciência da Computação  
-💻 Desenvolvedora Back-end
-🚀 Explorando tecnologia, programação e desenvolvimento de software
+ Ciência da Computação  
+ Desenvolvedora Back-end
+ Explorando tecnologia, programação e desenvolvimento de software
 
 ---
 
